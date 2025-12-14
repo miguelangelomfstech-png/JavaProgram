@@ -1,0 +1,108 @@
+﻿mvn.cmd : WARNING: A 
+terminally 
+deprecated method in 
+sun.misc.Unsafe has 
+been called
+At line:1 char:1
++ & "C:\Users\Work\ma
+ven-mvnd-1.0.3-window
+s-amd64\mvn\bin\mvn.c
+md" clea ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (WARNING   
+ : A term...has b    
+een called:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+WARNING: sun.misc.Uns
+afe::staticFieldBase 
+has been called by co
+m.google.inject.inter
+nal.aop.HiddenClassDe
+finer (file:/C:/Users
+/Work/maven-mvnd-1.0.
+3-windows-amd64/mvn/l
+ib/guice-5.1.0-classe
+s.jar)
+WARNING: Please 
+consider reporting 
+this to the 
+maintainers of class 
+com.google.inject.int
+ernal.aop.HiddenClass
+Definer
+WARNING: sun.misc.Uns
+afe::staticFieldBase 
+will be removed in a 
+future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.automation:selenium-framework >------------------
+[INFO] Building selenium-framework 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ selenium-framework ---
+[INFO] Deleting C:\Users\migue\git\JavaProgram\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ selenium-framework ---
+[INFO] skip non existing resourceDirectory C:\Users\migue\git\JavaProgram\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ selenium-framework ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 2 source files with javac [debug target 17] to target\classes
+[WARNING] location of system modules is not set in conjunction with -source 17
+  not setting the location of system modules may lead to class files that cannot run on JDK 17
+    --release 17 is recommended instead of -source 17 -target 17 because it sets the location of system modules automatically
+[INFO] /C:/Users/migue/git/JavaProgram/src/main/java/com/automation/pages/TestPage.java: C:\Users\migue\git\JavaProgram\src\main\java\com\automation\pages\TestPage.java uses or overrides a deprecated API.
+[INFO] /C:/Users/migue/git/JavaProgram/src/main/java/com/automation/pages/TestPage.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ selenium-framework ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ selenium-framework ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 3 source files with javac [debug target 17] to target\test-classes
+[INFO] -------------------------------------------------------------
+[WARNING] COMPILATION WARNING : 
+[INFO] -------------------------------------------------------------
+[WARNING] location of system modules is not set in conjunction with -source 17
+  not setting the location of system modules may lead to class files that cannot run on JDK 17
+    --release 17 is recommended instead of -source 17 -target 17 because it sets the location of system modules automatically
+[INFO] 1 warning
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/migue/git/JavaProgram/src/test/java/com/automation/utils/ExtentManager.java:[4,36] cannot find symbol
+  symbol:   class User
+  location: package com.aventstack.extentreports
+[INFO] 1 error
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.808 s
+[INFO] Finished at: 2025-12-14T12:36:30Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:testCompile (default-testCompile) on project selenium-framework: Compilation failure
+[ERROR] /C:/Users/migue/git/JavaProgram/src/test/java/com/automation/utils/ExtentManager.java:[4,36] cannot find symbol
+[ERROR]   symbol:   class User
+[ERROR]   location: package com.aventstack.extentreports
+[ERROR] 
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

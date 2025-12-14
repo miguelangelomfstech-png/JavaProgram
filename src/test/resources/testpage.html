@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Test Page</title>
+  </head>
+  <body>
+    <h1>Automation Test Page</h1>
+
+    <label for="usernameInput">Username:</label>
+    <input type="text" id="usernameInput" name="username" />
+    <br /><br />
+
+    <button
+      id="submitBtn"
+      onclick="document.getElementById('msg').innerText = 'Submitted!'"
+    >
+      Submit
+    </button>
+    <p id="msg"></p>
+    <br /><br />
+
+    <label>Terms:</label>
+    <input type="checkbox" name="termsCheckbox" /> Accept Terms <br /><br />
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="option1" /> Male
+    <input type="radio" name="gender" value="option2" /> Female <br /><br />
+
+    <label for="countrySelect">Country:</label>
+    <select id="countrySelect">
+      <option value="US">USA</option>
+      <option value="UK">UK</option>
+      <option value="CA">Canada</option>
+    </select>
+    <br /><br />
+
+    <table border="1" id="dataTable">
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Alice</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Bob</td>
+      </tr>
+    </table>
+    <br /><br />
+
+    <a href="#" id="linkId">Click Me Link</a>
+  </body>
+</html>

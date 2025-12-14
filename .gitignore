@@ -1,0 +1,13 @@
+target/
+.idea/
+.vscode/
+.metadata/
+*.iml
+.classpath
+.project
+.settings/
+.history/
+.DS_Store
+Thumbs.db
+test-output/
+*.log
